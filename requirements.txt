@@ -1,0 +1,38 @@
+
+# Python 3.10 + TensorFlow 2.10 (ultima version con GPU nativa en Windows)
+# Probado: todas las celdas nuevas (Elastic Net, XGBoost, NAS) corren con estas versiones
+#
+# Instalacion (en una terminal, dentro de la carpeta del proyecto):
+#   py -3.10 -m venv .venv
+#   .venv\Scripts\activate
+#   python -m pip install --upgrade pip
+#   pip install -r requirements.txt
+#   python -m ipykernel install --user --name mapuche310 --display-name "Python 3.10 (TF 2.10)"
+#
+# GPU NVIDIA (opcional): TF 2.10 necesita CUDA 11.2 y cuDNN 8.1.
+#   La forma mas sencilla es con conda en lugar de venv:
+#   conda create -n mapuche310 python=3.10
+#   conda activate mapuche310
+#   conda install -c conda-forge cudatoolkit=11.2 cudnn=8.1.0
+#   pip install -r requirements.txt
+# Verificacion: python -c "import tensorflow as tf; print(tf.config.list_physical_devices('GPU'))"
+# =====================================================================
+
+tensorflow==2.10.1
+numpy==1.23.5
+protobuf==3.19.6
+h5py==3.11.0
+pandas==2.2.3
+scipy==1.11.4
+scikit-learn==1.5.2
+xgboost==2.0.3
+statsmodels==0.14.4
+matplotlib==3.8.4
+seaborn==0.13.2
+PyWavelets==1.6.0
+holidays==0.62
+requests==2.32.3
+zstandard==0.23.0
+tzdata
+ipykernel
+jupyter
